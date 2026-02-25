@@ -1,1 +1,2 @@
-# README1
+.idea
+.vscode
